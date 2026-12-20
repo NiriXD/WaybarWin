@@ -15,7 +15,7 @@ A minimal, **Waybar**-inspired floating top status bar for Windows 10/11 compile
 
 ### Option 1: Download Standalone Executable
 1. Download WaybarWin.exe from **Releases**.
-2. Run WaybarWin.exe—it pins to the top of your screen, creates shortcuts, and runs silently in your system tray.
+2. Run WaybarWin.exe, it pins to the top of your screen, creates shortcuts, and runs silently in your system tray.
 
 ### Option 2: Build from Source
 Compile WaybarWin.exe on any Windows 10/11 machine using the built-in .NET Framework C# compiler:
